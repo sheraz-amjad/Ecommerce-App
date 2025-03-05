@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDyOcdsx5mXlH5_FlnCSwTHsJBsPsgQnJ4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>877752091205</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.cwtEcommerceApp</string>
+	<key>PROJECT_ID</key>
+	<string>rangriwaaj-41900</string>
+	<key>STORAGE_BUCKET</key>
+	<string>rangriwaaj-41900.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:877752091205:ios:c9b7aff9451dad58a8992c</string>
+</dict>
+</plist>
